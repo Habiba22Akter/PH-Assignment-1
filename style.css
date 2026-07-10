@@ -109,4 +109,61 @@ nav a:hover{
 
 }
 
+/* Speakers section */
+
+.speakers{
+    padding:100px 0;
+    background:#ffffff;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:48px;
+    font-weight:800;
+    color:#000102;
+}
+
+.speaker-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:35px;
+}
+
+.speaker-card{
+    background:#fff;
+    border:1px solid #E5E7EB;
+    border-radius:10px;
+}
+
+.speaker-card img{
+    width:100%;
+    height:310px;
+    object-fit:cover;
+}
+
+.speaker-info{
+    padding:24px;
+}
+
+.speaker-info span{
+    color:#2563eb;
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+.speaker-info h3{
+    margin:12px 0;
+    font-size:28px;
+    color:#0D1B2A;
+}
+
+.speaker-info p{
+    color:#6d6c6c;
+    font-size:15px;
+}
 
