@@ -71,4 +71,42 @@ nav a:hover{
     background:#153fd3;
 }
 
+/*  Hero section  */
+
+.hero{
+    margin-top:80px;
+    height:90vh;
+    text-align:center;
+    color:white; 
+    background-image:url("./assets/banner.jpg");
+    background-size:cover;
+    font-family:inter;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero-content{
+    text-align:center;
+    color:white; 
+
+}
+
+.hero h1{
+    font-size:72px;
+    font-weight:800;
+    margin-bottom:25px;
+}
+
+.hero h1 span{
+    font-style:italic;
+}
+
+.hero p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:180px;
+
+}
+
 
