@@ -295,3 +295,126 @@ color:#e5e7ebcc;
     background:#131313;
     color:#fff;
 }
+
+/* hecathon section */
+
+.hackathon{
+    padding:100px 0;
+    background:linear-gradient(135deg,#111827,#1e3a8a);
+    color:#fff;
+}
+
+.hackathon-header{
+    text-align:center;
+    max-width:800px;
+    margin:0 auto 70px;
+}
+
+.badge{
+    display:inline-block;
+    padding:8px 20px;
+    background:#2563eb;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.hackathon-header h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hackathon-header p{
+    color:#d1d5db;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.hackathon-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.hack-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:16px;
+    padding:35px;
+    text-align:center;
+    transition:.35s;
+}
+
+.hack-card:hover{
+    transform:translateY(-10px);
+    background:#2563eb;
+}
+
+.emoji img{
+    height:20%;
+    width:20%;
+    margin-bottom:20px;
+}
+
+.hack-card h3{
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.hack-card p{
+    color:#e5e7eb;
+    line-height:1.8;
+}
+
+.timeline-box{
+    margin-top:70px;
+    background:#fff;
+    color:#111827;
+    padding:50px;
+    border-radius:18px;
+}
+
+.timeline-box h3{
+    text-align:center;
+    font-size:34px;
+    margin-bottom:40px;
+}
+
+.timeline{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.time-item{
+    text-align:center;
+    border:2px dashed #2563eb;
+    border-radius:12px;
+    padding:25px;
+}
+
+.time-item h4{
+    color:#2563eb;
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.hack-btn{
+    display:block;
+    width:280px;
+    margin:50px auto 0;
+    text-align:center;
+    background:#2563eb;
+    color:#fff;
+    padding:16px;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.hack-btn:hover{
+    background:#1d4ed8;
+}
+
